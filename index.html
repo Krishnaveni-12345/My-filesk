@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krishnaveni Sundaram | Portfolio</title>
+  <meta name="description" content="Portfolio of Krishnaveni Sundaram – Aspiring Software Developer and Data Science Enthusiast from Tamil Nadu, India." />
+  <meta name="keywords" content="Krishnaveni Sundaram, Software Developer, Data Science, Scala, Big Data, SQL, Tamil Nadu" />
+  <meta property="og:title" content="Krishnaveni Sundaram | Portfolio" />
+  <meta property="og:description" content="Aspiring Software Developer & Data Science Enthusiast" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">KS<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+        <i class="fa fa-sun"></i>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">
+        <i class="fa fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── MOBILE NAV ── -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#about"          onclick="closeMobile()">About</a>
+    <a href="#skills"         onclick="closeMobile()">Skills</a>
+    <a href="#certifications" onclick="closeMobile()">Certifications</a>
+    <a href="#projects"       onclick="closeMobile()">Projects</a>
+    <a href="#education"      onclick="closeMobile()">Education</a>
+    <a href="#contact"        onclick="closeMobile()">Contact</a>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-glow2"></div>
+    <div class="hero-content">
+      <div class="hero-tag"><i class="fa fa-circle-dot"></i> Open to Opportunities</div>
+      <h1 class="hero-name">
+        Krishnaveni<br>
+        <span class="highlight">Sundaram</span>
+      </h1>
+      <p class="hero-title">Aspiring Software Developer &amp; Data Science Enthusiast</p>
+      <p class="hero-tagline">Building tomorrow's solutions with Scala, Big Data &amp; an insatiable drive to learn. Based in Tamil Nadu, India.</p>
+      <div class="hero-cta">
+        <a href="#contact"  class="btn btn-primary"><i class="fa fa-envelope"></i> Contact Me</a>
+        <a href="#projects" class="btn btn-outline"><i class="fa fa-code"></i> View Projects</a>
+        <a href="Krishnaveni_Sundaram_Resume.docx" class="btn btn-outline" download>
+          <i class="fa fa-download"></i> Resume
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">5</span><span class="stat-label">Certifications</span></div>
+        <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Technologies</span></div>
+        <div class="stat"><span class="stat-num">2027</span><span class="stat-label">Graduating</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── ABOUT ── -->
+  <section id="about">
+    <div class="reveal">
+      <p class="section-label">Who I Am</p>
+      <h2 class="section-title">About <span>Me</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal reveal-delay-1">
+        <p>I'm a <strong>Computer Science &amp; Engineering student</strong> from Tamil Nadu, India, with a deep passion for software development and data technologies. Currently pursuing my B.E. at Star Lion College of Engineering and Technology (graduating 2027).</p>
+        <p>My journey into tech has led me through <strong>Scala programming, Big Data ecosystems, and Data Science foundations</strong> — and I'm hungry for more. I believe the best solutions come from combining strong fundamentals with relentless curiosity.</p>
+        <p>I thrive in collaborative environments, adapt quickly to new challenges, and bring positive energy to every team I'm part of.</p>
+      </div>
+      <div class="about-cards reveal reveal-delay-2">
+        <div class="about-card">
+          <div class="about-card-icon"><i class="fa fa-rocket"></i></div>
+          <div><h4>Quick Learner</h4><p>Rapidly acquires new skills and adapts to evolving technologies.</p></div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon"><i class="fa fa-users"></i></div>
+          <div><h4>Team Player</h4><p>Brings collaborative spirit and positive attitude to every group.</p></div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon"><i class="fa fa-database"></i></div>
+          <div><h4>Data Enthusiast</h4><p>Passionate about Big Data, SQL analytics, and data-driven insights.</p></div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon"><i class="fa fa-lightbulb"></i></div>
+          <div><h4>Problem Solver</h4><p>Approaches challenges with structured thinking and creativity.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills">
+    <div class="reveal">
+      <p class="section-label">What I Know</p>
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card reveal reveal-delay-1">
+        <div class="skill-card-icon"><i class="fa fa-code"></i></div>
+        <h3>Programming Languages</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Scala</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">Basic Programming</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-2">
+        <div class="skill-card-icon"><i class="fa fa-server"></i></div>
+        <h3>Data Technologies</h3>
+        <div class="skill-tags">
+          <span class="skill-tag purple">Big Data</span>
+          <span class="skill-tag purple">Data Science</span>
+          <span class="skill-tag purple">SQL Analytics</span>
+          <span class="skill-tag purple">Data Pipelines</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-3">
+        <div class="skill-card-icon"><i class="fa fa-tools"></i></div>
+        <h3>Tools &amp; Technologies</h3>
+        <div class="skill-tags">
+          <span class="skill-tag gray">Git / GitHub</span>
+          <span class="skill-tag gray">MS Office</span>
+          <span class="skill-tag gray">Infosys Springboard</span>
+          <span class="skill-tag gray">Cisco NetAcad</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-4">
+        <div class="skill-card-icon"><i class="fa fa-star"></i></div>
+        <h3>Soft Skills</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Quick Learner</span>
+          <span class="skill-tag">Team Collaboration</span>
+          <span class="skill-tag">Adaptability</span>
+          <span class="skill-tag">Time Management</span>
+          <span class="skill-tag">Problem Solving</span>
+          <span class="skill-tag">Communication</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── CERTIFICATIONS ── -->
+  <section id="certifications">
+    <div class="reveal">
+      <p class="section-label">Credentials</p>
+      <h2 class="section-title">Certifications &amp; <span>Achievements</span></h2>
+    </div>
+    <div class="cert-grid">
+
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-badge"><i class="fa fa-certificate"></i></div>
+        <div class="cert-issuer"><i class="fa fa-building"></i> IBM &amp; edX</div>
+        <h3>DB0201EN: SQL for Data Science</h3>
+        <p>Mastered SQL fundamentals and advanced queries for data science use-cases through IBM's verified curriculum.</p>
+        <div class="cert-date"><i class="fa fa-calendar"></i> 2026 &nbsp;|&nbsp; Verified Certificate</div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-badge"><i class="fa fa-certificate"></i></div>
+        <div class="cert-issuer"><i class="fa fa-building"></i> Infosys Springboard</div>
+        <h3>Big Data 101</h3>
+        <p>Foundation course covering Big Data concepts, ecosystem tools, and real-world data processing techniques.</p>
+        <div class="cert-date"><i class="fa fa-calendar"></i> February 13, 2026</div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-3">
+        <div class="cert-badge"><i class="fa fa-certificate"></i></div>
+        <div class="cert-issuer"><i class="fa fa-building"></i> Infosys Springboard</div>
+        <h3>Big Data - 301</h3>
+        <p>Advanced Big Data course exploring large-scale data architectures, processing frameworks, and optimization.</p>
+        <div class="cert-date"><i class="fa fa-calendar"></i> February 20, 2026</div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-badge"><i class="fa fa-certificate"></i></div>
+        <div class="cert-issuer"><i class="fa fa-building"></i> Infosys Springboard</div>
+        <h3>Scala Programming</h3>
+        <p>Comprehensive Scala course covering functional programming, OOP, and building scalable JVM applications.</p>
+        <div class="cert-date"><i class="fa fa-calendar"></i> March 28, 2026</div>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-badge"><i class="fa fa-certificate"></i></div>
+        <div class="cert-issuer"><i class="fa fa-network-wired"></i> Cisco Networking Academy</div>
+        <h3>Introduction to Data Science</h3>
+        <p>Explored data science workflows, statistical foundations, and practical data analysis through Cisco's program.</p>
+        <div class="cert-date"><i class="fa fa-calendar"></i> April 08, 2026 &nbsp;|&nbsp; ID: dd5de60a</div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects">
+    <div class="reveal">
+      <p class="section-label">What I've Built</p>
+      <h2 class="section-title">Featured <span>Projects</span></h2>
+    </div>
+    <div class="project-grid">
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-header">
+          <div class="project-icon"><i class="fa fa-graduation-cap"></i></div>
+          <h3>Student Management System</h3>
+          <div class="tech-stack">
+            <span class="tech-chip">Scala</span>
+            <span class="tech-chip">OOP</span>
+            <span class="tech-chip">Data Structures</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <p>A console-based application to manage student records — add, update, search, and delete entries with clean logic.</p>
+          <ul class="project-highlights">
+            <li>Implemented full CRUD operations</li>
+            <li>Applied OOP design patterns for modularity</li>
+            <li>Strengthened problem-solving through Scala</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/krishnaveni--12345" class="project-link" target="_blank">
+              <i class="fab fa-github"></i> GitHub <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-header">
+          <div class="project-icon purple-icon"><i class="fa fa-database"></i></div>
+          <h3>SQL Data Analysis Practice</h3>
+          <div class="tech-stack">
+            <span class="tech-chip">SQL</span>
+            <span class="tech-chip">Data Science</span>
+            <span class="tech-chip">IBM Db2</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <p>Hands-on SQL exercises from IBM's Data Science certification — complex queries, joins, and aggregations on real datasets.</p>
+          <ul class="project-highlights">
+            <li>Multi-table JOINs for data retrieval</li>
+            <li>GROUP BY, HAVING, subqueries for analytics</li>
+            <li>Practical experience with IBM Db2 cloud</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/krishnaveni--12345" class="project-link" target="_blank">
+              <i class="fab fa-github"></i> GitHub <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── EDUCATION ── -->
+  <section id="education">
+    <div class="reveal">
+      <p class="section-label">Academic Background</p>
+      <h2 class="section-title">My <span>Education</span></h2>
+    </div>
+    <div class="edu-card reveal reveal-delay-1">
+      <div class="edu-year">2023 –<br>2027</div>
+      <div class="edu-info">
+        <h3>B.E. – Computer Science &amp; Engineering</h3>
+        <div class="institution"><i class="fa fa-university"></i> &nbsp;Star Lion College of Engineering and Technology, Tamil Nadu</div>
+        <p>Pursuing a comprehensive undergraduate degree focused on software engineering, programming fundamentals, data structures, and modern computing. Actively supplementing academics with industry certifications in Data Science and Big Data.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact">
+    <div class="reveal">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Let's <span>Connect</span></h2>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-info reveal reveal-delay-1">
+        <h3>Open to Opportunities</h3>
+        <p>Whether you're looking for an enthusiastic fresher, want to discuss data science, or just want to say hello — my inbox is always open!</p>
+        <div class="contact-links">
+          <a href="mailto:krishnaveniamutharanisk@gmail.com" class="contact-link">
+            <div class="contact-link-icon"><i class="fa fa-envelope"></i></div>
+            <div><span>Email</span><small>krishnaveniamutharanisk@gmail.com</small></div>
+          </a>
+          <a href="tel:+919345670945" class="contact-link">
+            <div class="contact-link-icon"><i class="fa fa-phone"></i></div>
+            <div><span>Phone</span><small>+91 9345670945</small></div>
+          </a>
+          <a href="https://linkedin.com/in/krishnaveniSundaram" target="_blank" class="contact-link">
+            <div class="contact-link-icon"><i class="fab fa-linkedin"></i></div>
+            <div><span>LinkedIn</span><small>linkedin.com/in/krishnaveniSundaram</small></div>
+          </a>
+          <a href="https://github.com/krishnaveni--12345" target="_blank" class="contact-link">
+            <div class="contact-link-icon"><i class="fab fa-github"></i></div>
+            <div><span>GitHub</span><small>github.com/krishnaveni--12345</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Hi Krishnaveni, I'd love to connect..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="submitBtn" style="width:100%;justify-content:center;">
+            <i class="fa fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <p>© 2026 <strong>Krishnaveni Sundaram</strong> · Built with passion from Tamil Nadu 🇮🇳</p>
+    <div class="footer-links">
+      <a href="mailto:krishnaveniamutharanisk@gmail.com" title="Email"><i class="fa fa-envelope"></i></a>
+      <a href="https://linkedin.com/in/krishnaveniSundaram" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/krishnaveni--12345" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+    </div>
+  </footer>
+
+  <!-- ── SCROLL TOP ── -->
+  <button id="scrollTop" aria-label="Scroll to top">
+    <i class="fa fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
